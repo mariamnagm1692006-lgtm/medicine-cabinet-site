@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-i18n="Medicine Cabinet – Your family's medicines, organized">Medicine Cabinet – Your family's medicines, organized</title>
+  <meta name="description" content="Medicine Cabinet helps families organize medicines, track expiry dates and quantities, and set medication reminders in one shared household." data-i18n="Medicine Cabinet helps families organize medicines, track expiry dates and quantities, and set medication reminders in one shared household." data-i18n-attr="content" />
+  <meta name="theme-color" content="#2E8B57" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Noto+Sans+Arabic:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome (icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="Skip to content">Skip to content</a>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#home" class="brand" aria-label="Medicine Cabinet home" data-i18n="Medicine Cabinet home" data-i18n-attr="aria-label">
+        <img src="assets/logo.png" alt="" width="36" height="36" />
+        <span>Medicine Cabinet</span>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Main navigation" data-i18n="Main navigation" data-i18n-attr="aria-label">
+        <a href="#home" class="nav__link" data-i18n="Home">Home</a>
+        <a href="#about" class="nav__link" data-i18n="About">About</a>
+        <a href="#features" class="nav__link" data-i18n="Features">Features</a>
+        <a href="#how-it-works" class="nav__link" data-i18n="How It Works">How It Works</a>
+        <a href="#contact" class="nav__link" data-i18n="Contact">Contact</a>
+        <div class="nav__tools">
+          <button class="btn btn--ghost btn--sm nav__tool" id="themeToggle" type="button" aria-label="Switch to dark mode"><i class="fa-solid fa-moon" aria-hidden="true"></i><span id="themeLabel">Dark mode</span></button>
+          <button class="btn btn--ghost btn--sm nav__tool" id="languageToggle" type="button" aria-label="Switch language to Arabic" lang="ar">العربية</button>
+        </div>
+        <a href="#download" class="btn btn--primary btn--sm nav__cta" data-i18n="Download App">Download App</a>
+      </nav>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks" data-i18n="Open menu" data-i18n-attr="aria-label">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <span class="pill"><i class="fa-brands fa-google-play"></i> <span data-i18n="Available on Google Play">Available on Google Play</span></span>
+          <h1 data-i18n="Your Family's Health, Organized in One Place.">Your Family's Health, Organized in One Place.</h1>
+          <p class="lead" data-i18n="Take control of your family's medications. Track medicines, monitor expiration dates, and never miss an important reminder.">Take control of your family's medications. Track medicines, monitor expiration dates, and never miss an important reminder.</p>
+          <div class="hero__actions">
+            <a href="#download" class="btn btn--primary btn--lg"><i class="fa-solid fa-download"></i> <span data-i18n="Download App">Download App</span></a>
+            <a href="#features" class="btn btn--ghost btn--lg" data-i18n="Explore Features">Explore Features</a>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-hidden="false">
+          <div class="phone phone--back">
+            <!-- REPLACE: assets/screens/join.webp with any real screenshot -->
+            <img src="assets/screens/join.webp" alt="Join or create a household screen" data-i18n="Join or create a household screen" data-i18n-attr="alt" width="270" height="600" loading="eager" />
+          </div>
+          <div class="phone phone--front">
+            <!-- REPLACE: assets/screens/home.webp with any real screenshot -->
+            <img src="assets/screens/home.webp" alt="Medicine Cabinet home screen showing medicine count, expired and ended stock" data-i18n="Medicine Cabinet home screen showing medicine count, expired and ended stock" data-i18n-attr="alt" width="270" height="600" loading="eager" />
+          </div>
+
+          <div class="float float--a">
+            <span class="float__icon float__icon--amber"><i class="fa-solid fa-calendar-xmark"></i></span>
+            <div><strong data-i18n="Expiry alert">Expiry alert</strong><small data-i18n="Spot expired medicines">Spot expired medicines</small></div>
+          </div>
+          <div class="float float--b">
+            <span class="float__icon"><i class="fa-solid fa-bell"></i></span>
+            <div><strong data-i18n="Reminder set">Reminder set</strong><small data-i18n="Alarm with your note">Alarm with your note</small></div>
+          </div>
+          <div class="float float--c">
+            <span class="float__icon float__icon--rose"><i class="fa-solid fa-box-open"></i></span>
+            <div><strong data-i18n="Low stock">Low stock</strong><small data-i18n="Know when it ends">Know when it ends</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div class="about__visual reveal">
+          <div class="phone phone--flat">
+            <!-- REPLACE: real screenshot of medicine details -->
+            <img src="assets/screens/detail.webp" alt="Medicine details screen with expiry date, quantity and owner" data-i18n="Medicine details screen with expiry date, quantity and owner" data-i18n-attr="alt" width="270" height="600" loading="lazy" />
+          </div>
+          <div class="about__blob" aria-hidden="true"></div>
+        </div>
+        <div class="about__copy reveal">
+          <h2 data-i18n="Simplifying Medicine Management for Every Family">Simplifying Medicine Management for Every Family</h2>
+          <p data-i18n="Medicines pile up in drawers, bags and bathroom shelves. Nobody knows what is left, what has expired, or who bought what.">Medicines pile up in drawers, bags and bathroom shelves. Nobody knows what is left, what has expired, or who bought what.</p>
+          <p data-i18n="Medicine Cabinet puts everything in one shared household. Everyone sees the same list, the same quantities and the same expiry dates, so you always know what you have before you need it.">Medicine Cabinet puts everything in one shared household. Everyone sees the same list, the same quantities and the same expiry dates, so you always know what you have before you need it.</p>
+          <ul class="ticks">
+            <li data-i18n="One shared list for the whole family"><i class="fa-solid fa-circle-check"></i> One shared list for the whole family</li>
+            <li data-i18n="Clear status for every medicine: healthy, low or expired"><i class="fa-solid fa-circle-check"></i> Clear status for every medicine: healthy, low or expired</li>
+            <li data-i18n="Details, owner and storage place at a glance"><i class="fa-solid fa-circle-check"></i> Details, owner and storage place at a glance</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section class="section section--tint" id="features">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 data-i18n="Everything your cabinet needs">Everything your cabinet needs</h2>
+          <p data-i18n="Seven simple tools that work together to keep your family's medicines under control.">Seven simple tools that work together to keep your family's medicines under control.</p>
+        </div>
+
+        <div class="features">
+          <article class="card feature feature--wide reveal">
+            <span class="feature__icon"><i class="fa-solid fa-house-user"></i></span>
+            <h3 data-i18n="Household Management">Household Management</h3>
+            <p data-i18n="Create or join a household and manage shared medications with family members.">Create or join a household and manage shared medications with family members.</p>
+          </article>
+          <article class="card feature reveal">
+            <span class="feature__icon"><i class="fa-solid fa-qrcode"></i></span>
+            <h3 data-i18n="Medicine Scanning">Medicine Scanning</h3>
+            <p data-i18n="Scan medicines to make adding and managing medication information easier.">Scan medicines to make adding and managing medication information easier.</p>
+          </article>
+          <article class="card feature reveal">
+            <span class="feature__icon"><i class="fa-solid fa-bell"></i></span>
+            <h3 data-i18n="Smart Reminders">Smart Reminders</h3>
+            <p data-i18n="Stay on track with medication schedules and important reminders.">Stay on track with medication schedules and important reminders.</p>
+          </article>
+          <article class="card feature reveal">
+            <span class="feature__icon feature__icon--amber"><i class="fa-solid fa-calendar-xmark"></i></span>
+            <h3 data-i18n="Expiry Date Alerts">Expiry Date Alerts</h3>
+            <p data-i18n="Keep track of expiration dates and identify expired medicines.">Keep track of expiration dates and identify expired medicines.</p>
+          </article>
+          <article class="card feature reveal">
+            <span class="feature__icon feature__icon--rose"><i class="fa-solid fa-layer-group"></i></span>
+            <h3 data-i18n="Quantity Tracking">Quantity Tracking</h3>
+            <p data-i18n="Monitor medicine quantities and get alerts when supplies are running low.">Monitor medicine quantities and get alerts when supplies are running low.</p>
+          </article>
+          <article class="card feature reveal">
+            <span class="feature__icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+            <h3 data-i18n="Medicine Search">Medicine Search</h3>
+            <p data-i18n="Find medicines quickly and view their details.">Find medicines quickly and view their details.</p>
+          </article>
+          <article class="card feature feature--wide reveal">
+            <span class="feature__icon"><i class="fa-solid fa-users"></i></span>
+            <h3 data-i18n="Family Members">Family Members</h3>
+            <p data-i18n="Manage household members and access shared medicine information.">Manage household members and access shared medicine information.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 data-i18n="How it works">How it works</h2>
+          <p data-i18n="From sign-up to a fully organized cabinet in three steps.">From sign-up to a fully organized cabinet in three steps.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">1</span>
+            <div class="step__shot"><img src="assets/screens/join.webp" alt="Join or create a household" data-i18n="Join or create a household" data-i18n-attr="alt" width="270" height="600" loading="lazy" /></div>
+            <h3 data-i18n="Create or Join Your Household">Create or Join Your Household</h3>
+            <p data-i18n="Start a new household, or join your family's with a household ID or QR code.">Start a new household, or join your family's with a household ID or QR code.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">2</span>
+            <div class="step__shot"><img src="assets/screens/home.webp" alt="Scan a medicine from the home screen" data-i18n="Scan a medicine from the home screen" data-i18n-attr="alt" width="270" height="600" loading="lazy" /></div>
+            <h3 data-i18n="Add and Organize Your Medicines">Add and Organize Your Medicines</h3>
+            <p data-i18n="Scan a medicine and add it in seconds. Set its quantity and expiry date.">Scan a medicine and add it in seconds. Set its quantity and expiry date.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">3</span>
+            <div class="step__shot"><img src="assets/screens/alerts.webp" alt="Alerts screen listing medicines by status" data-i18n="Alerts screen listing medicines by status" data-i18n-attr="alt" width="270" height="600" loading="lazy" /></div>
+            <h3 data-i18n="Track, Manage, and Stay Updated">Track, Manage, and Stay Updated</h3>
+            <p data-i18n="Check status, set reminders and see what needs attention.">Check status, set reminders and see what needs attention.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ APP PREVIEW ============ -->
+    <section class="section section--dark" id="preview">
+      <div class="container">
+        <div class="section__head section__head--light reveal">
+          <h2 data-i18n="See the app">See the app</h2>
+          <p data-i18n="Real screens from Medicine Cabinet, in English and Arabic.">Real screens from Medicine Cabinet, in English and Arabic.</p>
+        </div>
+      </div>
+
+      <div class="gallery" id="gallery" tabindex="0" aria-label="App screenshots, scroll horizontally" data-i18n="App screenshots, scroll horizontally" data-i18n-attr="aria-label">
+        <!-- Each figure = one real screenshot. To swap an image, replace the file in assets/screens/ or change the src below. -->
+        <figure class="shot"><div class="phone phone--flat"><img src="assets/screens/splash.webp" alt="Splash screen" data-i18n="Splash screen" data-i18n-attr="alt" width="270" height="600" loading="lazy" /></div><figcaption data-i18n="Welcome">Welcome</figcaption></figure>
+        <figure class="shot">
+          <div class="phone phone--flat"><img src="assets/screens/onboarding-cabinet.png" alt="Introduction to organizing medicines in one cabinet" data-i18n="Introduction to organizing medicines in one cabinet" data-i18n-attr="alt" width="270" height="600" loading="lazy" /></div>
+          <figcaption data-i18n="Keep medicines in one place">Keep medicines in one place</figcaption>
+          <p class="shot__description" data-i18n="Store and organize your family's medicines together in one easy-to-find cabinet.">Store and organize your family's medicines together in one easy-to-find cabinet.</p>
+        </figure>
+        <figure class="shot">
+          <div class="phone phone--flat"><img src="assets/screens/onboarding-scan.png" alt="Introduction to scanning medicine details" data-i18n="Introduction to scanning medicine details" data-i18n-attr="alt" width="270" height="600" loading="lazy" /></div>
+          <figcaption data-i18n="Scan medicine details">Scan medicine details</figcaption>
+          <p class="shot__description" data-i18n="Take a photo to help identify medicine information and its expiry date.">Take a photo to help identify medicine information and its expiry date.</p>
+        </figure>
+        <figure class="shot">
+          <div class="phone phone--flat"><img src="assets/screens/onboarding-track.png" alt="Introduction to tracking medicines and health" data-i18n="Introduction to tracking medicines and health" data-i18n-attr="alt" width="270" height="600" loading="lazy" /></div>
+          <figcaption data-i18n="Track medicines and health">Track medicines and health</figcaption>
+          <p class="shot__description" data-i18n="Review expiry dates and remaining quantities to see what needs attention.">Review expiry dates and remaining quantities to see what needs attention.</p>
+        </figure>
+        <figure class="shot">
+          <div class="phone phone--flat"><img src="assets/screens/login.png" alt="Medicine Cabinet sign-in screen" data-i18n="Medicine Cabinet sign-in screen" data-i18n-attr="alt" width="270" height="600" loading="lazy" /></div>
+          <figcaption data-i18n="Sign in securely">Sign in securely</figcaption>
+          <p class="shot__description" data-i18n="Log in with email and password, recover a forgotten password, or continue with Google.">Log in with email and password, recover a forgotten password, or continue with Google.</p>
+        </figure>
+        <figure class="shot"><div class="phone phone--flat"><img src="assets/screens/signup.webp" alt="Create account screen" data-i18n="Create account screen" data-i18n-attr="alt" width="270" height="600" loading="lazy" /></div><figcaption data-i18n="Create your account">Create your account</figcaption></figure>
+        <figure class="shot"><div class="phone phone--flat"><img src="assets/screens/join.webp" alt="Join a household using its ID or create a new household" data-i18n="Join a household using its ID or create a new household" data-i18n-attr="alt" width="270" height="600" loading="lazy" /></div><figcaption data-i18n="Join your household">Join your household</figcaption></figure>
+        <figure class="shot">
+          <div class="phone phone--flat"><img src="assets/screens/create-household.png" alt="Create a household or join one using a household ID" data-i18n="Create a household or join one using a household ID" data-i18n-attr="alt" width="270" height="600" loading="lazy" /></div>
+          <figcaption data-i18n="Create or join a household">Create or join a household</figcaption>
+          <p class="shot__description" data-i18n="Start a shared cabinet with a household name, or join your family's existing household using its ID.">Start a shared cabinet with a household name, or join your family's existing household using its ID.</p>
+        </figure>
+        <figure class="shot"><div class="phone phone--flat"><img src="assets/screens/home.webp" alt="Home dashboard" data-i18n="Home dashboard" data-i18n-attr="alt" width="270" height="600" loading="lazy" /></div><figcaption data-i18n="Home dashboard">Home dashboard</figcaption></figure>
+        <figure class="shot">
+          <div class="phone phone--flat"><img src="assets/screens/medicines-list.png" alt="Searchable list of household medicines with quantities and expiry dates" data-i18n="Searchable list of household medicines with quantities and expiry dates" data-i18n-attr="alt" width="270" height="600" loading="lazy" /></div>
+          <figcaption data-i18n="Browse your medicines">Browse your medicines</figcaption>
+          <p class="shot__description" data-i18n="Search the shared inventory and check each medicine's form, remaining quantity, expiry date, and owner.">Search the shared inventory and check each medicine's form, remaining quantity, expiry date, and owner.</p>
+        </figure>
+        <figure class="shot"><div class="phone phone--flat"><img src="assets/screens/detail.webp" alt="Medicine details in dark mode" data-i18n="Medicine details in dark mode" data-i18n-attr="alt" width="270" height="600" loading="lazy" /></div><figcaption data-i18n="Medicine details">Medicine details</figcaption></figure>
+        <figure class="shot"><div class="phone phone--flat"><img src="assets/screens/alerts.webp" alt="Alerts list in Arabic" data-i18n="Alerts list in Arabic" data-i18n-attr="alt" width="270" height="600" loading="lazy" /></div><figcaption data-i18n="Medicine status">Medicine status</figcaption></figure>
+        <figure class="shot">
+          <div class="phone phone--flat"><img src="assets/screens/medication-schedules.png" alt="List of medication schedules with actions to complete, edit, or delete" data-i18n="List of medication schedules with actions to complete, edit, or delete" data-i18n-attr="alt" width="270" height="600" loading="lazy" /></div>
+          <figcaption data-i18n="Medication schedules">Medication schedules</figcaption>
+          <p class="shot__description" data-i18n="Review reminders, mark a dose as taken, or edit and remove a schedule.">Review reminders, mark a dose as taken, or edit and remove a schedule.</p>
+        </figure>
+        <figure class="shot"><div class="phone phone--flat"><img src="assets/screens/schedule.webp" alt="Create schedule time picker" data-i18n="Create schedule time picker" data-i18n-attr="alt" width="270" height="600" loading="lazy" /></div><figcaption data-i18n="Create a reminder">Create a reminder</figcaption></figure>
+        <figure class="shot">
+          <div class="phone phone--flat"><img src="assets/screens/household-members.png" alt="Household members and their profiles" data-i18n="Household members and their profiles" data-i18n-attr="alt" width="270" height="600" loading="lazy" /></div>
+          <figcaption data-i18n="Household members">Household members</figcaption>
+          <p class="shot__description" data-i18n="See who belongs to your household and keep shared medicine information connected to the right people.">See who belongs to your household and keep shared medicine information connected to the right people.</p>
+        </figure>
+        <figure class="shot">
+          <div class="phone phone--flat"><img src="assets/screens/member-details.png" alt="Member profile and medicines assigned to them" data-i18n="Member profile and medicines assigned to them" data-i18n-attr="alt" width="270" height="600" loading="lazy" /></div>
+          <figcaption data-i18n="Member details">Member details</figcaption>
+          <p class="shot__description" data-i18n="Review a member's profile and the medicines assigned to them.">Review a member's profile and the medicines assigned to them.</p>
+        </figure>
+        <figure class="shot">
+          <div class="phone phone--flat"><img src="assets/screens/profile.png" alt="Profile and app settings screen" data-i18n="Profile and app settings screen" data-i18n-attr="alt" width="270" height="600" loading="lazy" /></div>
+          <figcaption data-i18n="Personalize your app">Personalize your app</figcaption>
+          <p class="shot__description" data-i18n="Manage profile and household settings, choose a language, and switch the app's appearance.">Manage profile and household settings, choose a language, and switch the app's appearance.</p>
+        </figure>
+        <figure class="shot">
+          <div class="phone phone--flat"><img src="assets/screens/household-qr.png" alt="Household invitation QR code" data-i18n="Household invitation QR code" data-i18n-attr="alt" width="270" height="600" loading="lazy" /></div>
+          <figcaption data-i18n="Invite family members">Invite family members</figcaption>
+          <p class="shot__description" data-i18n="Share a household invitation so family members can join the shared medicine cabinet.">Share a household invitation so family members can join the shared medicine cabinet.</p>
+        </figure>
+      </div>
+
+      <div class="container gallery__controls">
+        <button class="icon-btn" id="galPrev" aria-label="Previous screenshots" data-i18n="Previous screenshots" data-i18n-attr="aria-label"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="icon-btn" id="galNext" aria-label="Next screenshots" data-i18n="Next screenshots" data-i18n-attr="aria-label"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </section>
+
+    <!-- ============ WHY CHOOSE ============ -->
+    <section class="section" id="why">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 data-i18n="Why choose Medicine Cabinet?">Why choose Medicine Cabinet?</h2>
+        </div>
+        <div class="why">
+          <div class="why__item reveal"><i class="fa-solid fa-folder-tree"></i><h3 data-i18n="Easy medicine organization">Easy medicine organization</h3><p data-i18n="Every medicine in one tidy list with its details.">Every medicine in one tidy list with its details.</p></div>
+          <div class="why__item reveal"><i class="fa-solid fa-people-roof"></i><h3 data-i18n="Better household coordination">Better household coordination</h3><p data-i18n="The whole family sees the same up-to-date cabinet.">The whole family sees the same up-to-date cabinet.</p></div>
+          <div class="why__item reveal"><i class="fa-solid fa-hourglass-half"></i><h3 data-i18n="Expiration date monitoring">Expiration date monitoring</h3><p data-i18n="Know what is healthy and what has expired.">Know what is healthy and what has expired.</p></div>
+          <div class="why__item reveal"><i class="fa-solid fa-pills"></i><h3 data-i18n="Convenient medicine tracking">Convenient medicine tracking</h3><p data-i18n="Quantities and storage place, always at hand.">Quantities and storage place, always at hand.</p></div>
+          <div class="why__item reveal"><i class="fa-solid fa-face-smile"></i><h3 data-i18n="Simple and friendly interface">Simple and friendly interface</h3><p data-i18n="Clear screens that anyone in the family can use.">Clear screens that anyone in the family can use.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DOWNLOAD ============ -->
+    <section class="section" id="download">
+      <div class="container">
+        <div class="cta reveal">
+          <div class="cta__copy">
+            <h2 data-i18n="Take the First Step Toward Better Medicine Organization.">Take the First Step Toward Better Medicine Organization.</h2>
+            <p data-i18n="Download Medicine Cabinet and make managing your family's medicines easier.">Download Medicine Cabinet and make managing your family's medicines easier.</p>
+            <div class="store-row">
+              <!-- Store links are configured in script.js (CONFIG). -->
+              <a href="#" class="store" data-store="googlePlay" id="btnGooglePlay">
+                <i class="fa-brands fa-google-play"></i>
+                <span data-i18n="Google Play"><small data-i18n="Get it on">Get it on</small>Google Play</span>
+                <em class="store__badge" data-badge data-i18n="Coming soon">Coming soon</em>
+              </a>
+              <a href="#" class="store" data-store="appStore" id="btnAppStore">
+                <i class="fa-brands fa-apple"></i>
+                <span data-i18n="App Store"><small data-i18n="Download on the">Download on the</small>App Store</span>
+                <em class="store__badge" data-badge data-i18n="Coming soon">Coming soon</em>
+              </a>
+            </div>
+            <p class="cta__note" id="storeNote" data-i18n="Get Medicine Cabinet on Google Play.">Get Medicine Cabinet on Google Play.</p>
+          </div>
+          <div class="cta__visual" aria-hidden="true">
+            <div class="phone phone--flat"><img src="assets/screens/home.webp" alt="" width="270" height="600" loading="lazy" /></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="contact">
+    <div class="container footer__grid">
+      <div class="footer__about">
+        <a href="#home" class="brand brand--light"><img src="assets/logo.png" alt="" width="36" height="36" /><span>Medicine Cabinet</span></a>
+        <p data-i18n="A family medicine manager that keeps every household's medicines, quantities and expiry dates in one place.">A family medicine manager that keeps every household's medicines, quantities and expiry dates in one place.</p>
+      </div>
+
+      <div>
+        <h4 data-i18n="Navigate">Navigate</h4>
+        <ul>
+          <li><a href="#home" data-i18n="Home">Home</a></li>
+          <li><a href="#about" data-i18n="About">About</a></li>
+          <li><a href="#features" data-i18n="Features">Features</a></li>
+          <li><a href="#how-it-works" data-i18n="How It Works">How It Works</a></li>
+          <li><a href="#download" data-i18n="Download">Download</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 data-i18n="Contact">Contact</h4>
+        <ul class="contact">
+          <li><i class="fa-solid fa-envelope"></i> <a href="mailto:medicine.cabinet.support@gmail.com">medicine.cabinet.support@gmail.com</a></li>
+          <li data-i18n="Egypt"><i class="fa-solid fa-location-dot"></i> Egypt</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 data-i18n="Legal">Legal</h4>
+        <ul>
+          <!-- LEGAL: link to your real Privacy Policy and Terms pages -->
+          <li><a href="#" data-i18n="Privacy Policy">Privacy Policy</a></li>
+          <li><a href="#" data-i18n="Terms & Conditions">Terms &amp; Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>&copy; <span id="year">2026</span> <span data-i18n="Medicine Cabinet. All rights reserved.">Medicine Cabinet. All rights reserved.</span></p>
+      <p data-i18n="Medicine Cabinet helps you organize your medicines. It does not replace advice from a doctor or pharmacist.">Medicine Cabinet helps you organize your medicines. It does not replace advice from a doctor or pharmacist.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
